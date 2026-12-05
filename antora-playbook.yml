@@ -69,6 +69,8 @@ antora:
         index_latest_only: true
         index_by_heading: true
         snippet_length: 200
+      contrastCheck:
+        suppress: contrast-check.suppress.json
       linkValidator:
         reportEmail: dlang@devcentr.org
       orphanFinder:

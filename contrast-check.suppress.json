@@ -1,0 +1,23 @@
+[
+  {
+    "id": "dlang-copy-button-focus",
+    "rule": "focus-not-visible",
+    "selector": "div.listingblock > div.content > div.source-toolbox > button.copy-button",
+    "reason": "The code-block copy button from the Valentus bundle has no visible keyboard focus indicator. The fix belongs in Valentus, not this hub. Accepted when the hub moved to facto-stack v0.5 so the 404 sidebar fix could ship.",
+    "expires": "2027-01-31"
+  },
+  {
+    "id": "dlang-search-scope-focus",
+    "rule": "focus-not-visible",
+    "selector": "#valentus-search-scope",
+    "reason": "The search scope select from Valentus and antora-search-chat has no visible keyboard focus indicator. The fix belongs upstream. Accepted when the hub moved to facto-stack v0.5.",
+    "expires": "2027-01-31"
+  },
+  {
+    "id": "dlang-search-input-focus",
+    "rule": "focus-not-visible",
+    "selector": "#search-input",
+    "reason": "The search field draws its focus ring on the Valentus search compound, not on #search-input, so the check sees no indicator on the input. The fix belongs upstream. Accepted when the hub moved to facto-stack v0.5.",
+    "expires": "2027-01-31"
+  }
+]
