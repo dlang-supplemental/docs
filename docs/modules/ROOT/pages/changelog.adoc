@@ -6,6 +6,11 @@ This changelog records notable changes to the D Lang Supplemental documentation 
 
 == 2026-12-05
 
+=== Sidebar after a 404 page
+
+* Moved to Facto stack `v0.5` (v0.5.4). After visiting a 404 page the sidebar stayed empty for the rest of the visit. The SoftNav fix in v0.5.4 loads the next page for real when leaving a 404 or switching between components such as Home and Densor, and a second click in the sidebar no longer lands on a 404.
+* Facto v0.5 also runs the built-in contrast check after each build, in light and dark mode.
+
 === Duplicate footer scripts
 
 * Removed the unused copy of `supplemental-ui/js/soft-nav.js`. The soft-nav extension overwrites that file when the site is built, so edits to the copy in this repo never reached the published pages.
