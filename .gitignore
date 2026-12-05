@@ -4,3 +4,4 @@ build/
 .antora-local-sources.yml
 .antora-local-sources.yaml
 .link-check-cache.json
+.contrast-check-baseline.json

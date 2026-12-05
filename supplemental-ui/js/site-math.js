@@ -14,7 +14,7 @@
     const link = document.createElement('link')
     link.rel = 'stylesheet'
     link.href = href
-    link.dataset.adtKatex = href
+    link.dataset.valentusKatex = href
     document.head.appendChild(link)
   }
 
@@ -32,7 +32,7 @@
       const s = document.createElement('script')
       s.src = src
       s.defer = true
-      s.dataset.adtKatex = src
+      s.dataset.valentusKatex = src
       s.onload = () => {
         s.dataset.loaded = '1'
         resolve()
