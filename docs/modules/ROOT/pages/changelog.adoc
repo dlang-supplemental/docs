@@ -9,6 +9,7 @@ This changelog records notable changes to the D Lang Supplemental documentation 
 === Sidebar after a 404 page
 
 * Moved to Facto stack `v0.5` (v0.5.4). After visiting a 404 page the sidebar stayed empty for the rest of the visit. The SoftNav fix in v0.5.4 loads the next page for real when leaving a 404 or switching between components such as Home and Densor, and a second click in the sidebar no longer lands on a 404.
+* Facto v0.5.5 also fixes search results that opened a 404 after a soft navigation to a deeper page, and the favicon request that 404ed after one.
 * Facto v0.5 also runs the built-in contrast check after each build, in light and dark mode. Three missing keyboard focus indicators that come from the Valentus bundle (code copy button, search scope, search field) are accepted in `contrast-check.suppress.json` until 2027-01-31; the fixes belong upstream.
 
 === Math scripts on soft navigation
