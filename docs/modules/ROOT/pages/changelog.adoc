@@ -4,6 +4,13 @@
 
 This changelog records notable changes to the D Lang Supplemental documentation portal itself, including playbook additions, configuration changes, and global reorganizations.
 
+== 2026-12-05
+
+=== Duplicate footer scripts
+
+* Removed the unused copy of `supplemental-ui/js/soft-nav.js`. The soft-nav extension overwrites that file when the site is built, so edits to the copy in this repo never reached the published pages.
+* Removed the footer tags that loaded `soft-nav.js` and a second `site-math.js`. The extension injects `soft-nav.js` after `site.js`, and the Valentus footer already loads `site-math.js`.
+
 == 2026-11-19
 
 === Bend and Unison links on Learning about D
