@@ -77,7 +77,7 @@ antora:
         reportEmail: dlang@devcentr.org
         failOnUnresolved: false
       asciidocAttributes:
-        page-context-keyword-base: "/docs/keywords"
+        page-context-keyword-base: "/docs/home/keywords"
         source-highlighter: highlight.js
         icons: font
     - require: ./lib/page-context-keywords-host.js
@@ -87,6 +87,6 @@ antora:
 
 asciidoc:
   attributes:
-    page-context-keyword-base: "/docs/keywords"
+    page-context-keyword-base: "/docs/home/keywords"
     source-highlighter: highlight.js
     icons: font

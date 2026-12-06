@@ -10,6 +10,10 @@ This changelog records notable changes to the D Lang Supplemental documentation 
 
 * The hub loader imports `themed-svg-element.js` from the UI bundle, the same file the Valentus footer loads. A second copy from jsDelivr registered another `themed-svg` constructor and threw on every full page load. Soft navigation still upgrades `.imageblock.themed-svg img`.
 
+=== Keyword links under Home
+
+* Keyword pills use `/docs/home/keywords`. The keyword pages are on the `home` component, so links to `/docs/keywords/proposal/` were 404s. Both `page-context-keyword-base` values in the playbook are `/docs/home/keywords`.
+
 == 2026-12-05
 
 === Facto v0.5.7: saved theme after Back, unlisted pages in the sidebar
