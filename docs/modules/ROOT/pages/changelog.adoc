@@ -6,6 +6,12 @@ This changelog records notable changes to the D Lang Supplemental documentation 
 
 == 2026-12-05
 
+=== Facto v0.5.6: theme switch, nav tree and logo hover
+
+* Moved to Facto stack `v0.5` (v0.5.6). The light/dark switch no longer freezes the page and keeps a saved theme when the tab is hidden or restored from the back-forward cache. Valentus 4.3.4 makes the header logo and site title behave like links, with a keyboard focus ring.
+* The nav forest fixes (a component root stays open on pages missing from its nav, horizontal scroll) ship in site-nav-tree 0.6.15 with the pack. The forest nav stays off on this hub.
+* Contrast Check 0.5.0 comes with the pack. Without the optional `ui-check` binary the built-in checks run as before; the existing suppressions still apply.
+
 === Sidebar after a 404 page
 
 * Moved to Facto stack `v0.5` (v0.5.4). After visiting a 404 page the sidebar stayed empty for the rest of the visit. The SoftNav fix in v0.5.4 loads the next page for real when leaving a 404 or switching between components such as Home and Densor, and a second click in the sidebar no longer lands on a 404.
