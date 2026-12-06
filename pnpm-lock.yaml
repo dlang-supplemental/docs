@@ -54,8 +54,8 @@ packages:
     peerDependencies:
       '@antora/site-generator': '>=3.1.0'
 
-  '@antora-supplemental/asciidoc-link-validator@git+https://git@github.com:antora-supplemental/asciidoc-link-validator.git#a956e9f4cb99c9011b5f4f617fc558f1d2d23c32':
-    resolution: {commit: a956e9f4cb99c9011b5f4f617fc558f1d2d23c32, repo: git@github.com:antora-supplemental/asciidoc-link-validator.git, type: git}
+  '@antora-supplemental/asciidoc-link-validator@https://codeload.github.com/antora-supplemental/asciidoc-link-validator/tar.gz/a956e9f4cb99c9011b5f4f617fc558f1d2d23c32':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/asciidoc-link-validator/tar.gz/a956e9f4cb99c9011b5f4f617fc558f1d2d23c32}
     version: 0.2.3
     engines: {node: '>=18'}
     hasBin: true
@@ -84,8 +84,8 @@ packages:
       '@antora/site-generator':
         optional: true
 
-  '@antora-supplemental/color-scheme@git+https://git@github.com:antora-supplemental/antora-ui-chassis.git#ecf83e69ec7bfac298bc01f8c388ac7acc1c9481&path:packages/color-scheme':
-    resolution: {commit: ecf83e69ec7bfac298bc01f8c388ac7acc1c9481, path: packages/color-scheme, repo: git@github.com:antora-supplemental/antora-ui-chassis.git, type: git}
+  '@antora-supplemental/color-scheme@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/ecf83e69ec7bfac298bc01f8c388ac7acc1c9481#path:packages/color-scheme':
+    resolution: {path: packages/color-scheme, tarball: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/ecf83e69ec7bfac298bc01f8c388ac7acc1c9481}
     version: 0.5.3
 
   '@antora-supplemental/contrast-check@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/59817cc2f02f591ba32585456b4e84a02d65c7b0#path:packages/contrast-check':
@@ -100,8 +100,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@antora-supplemental/diagram-engines-shared@git+https://git@github.com:antora-supplemental/antora-diagram-engines.git#8e9eec9d367e7ce9763d71ba969b05d414a26c3a&path:packages/shared':
-    resolution: {commit: 8e9eec9d367e7ce9763d71ba969b05d414a26c3a, path: packages/shared, repo: git@github.com:antora-supplemental/antora-diagram-engines.git, type: git}
+  '@antora-supplemental/diagram-engines-shared@https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/8e9eec9d367e7ce9763d71ba969b05d414a26c3a#path:packages/shared':
+    resolution: {path: packages/shared, tarball: https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/8e9eec9d367e7ce9763d71ba969b05d414a26c3a}
     version: 0.1.0
     engines: {node: '>=18'}
 
@@ -260,8 +260,8 @@ packages:
     peerDependencies:
       '@antora/site-generator': '>=3.1.0'
 
-  '@antora-supplemental/soft-nav-context@git+https://git@github.com:antora-supplemental/antora-ui-chassis.git#2518b319a80b6abb23c0c4f7ca05fba896d69c4a&path:packages/soft-nav-context':
-    resolution: {commit: 2518b319a80b6abb23c0c4f7ca05fba896d69c4a, path: packages/soft-nav-context, repo: git@github.com:antora-supplemental/antora-ui-chassis.git, type: git}
+  '@antora-supplemental/soft-nav-context@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/2518b319a80b6abb23c0c4f7ca05fba896d69c4a#path:packages/soft-nav-context':
+    resolution: {path: packages/soft-nav-context, tarball: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/2518b319a80b6abb23c0c4f7ca05fba896d69c4a}
     version: 0.2.0
 
   '@antora-supplemental/soft-nav-page-toc@https://codeload.github.com/antora-supplemental/soft-nav-page-toc/tar.gz/a3c96d4a7a6f0781fc0e84c94aeb1d4d62408d9e':
@@ -274,8 +274,8 @@ packages:
       '@antora/site-generator':
         optional: true
 
-  '@antora-supplemental/soft-nav@git+https://git@github.com:antora-supplemental/antora-ui-chassis.git#66df091d1de3d1735c75999a357529688a2d1e81&path:packages/soft-nav':
-    resolution: {commit: 66df091d1de3d1735c75999a357529688a2d1e81, path: packages/soft-nav, repo: git@github.com:antora-supplemental/antora-ui-chassis.git, type: git}
+  '@antora-supplemental/soft-nav@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/66df091d1de3d1735c75999a357529688a2d1e81#path:packages/soft-nav':
+    resolution: {path: packages/soft-nav, tarball: https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/66df091d1de3d1735c75999a357529688a2d1e81}
     version: 0.1.6
 
   '@antora-supplemental/stale-page@https://codeload.github.com/antora-supplemental/stale-page/tar.gz/5c24c9bf8d5755487dd8c9156e8c8c96c23d841a':
@@ -283,11 +283,6 @@ packages:
     version: 0.1.1
     engines: {node: '>=18'}
     hasBin: true
-
-  '@antora-supplemental/triage-ux-kit@git+https://git@github.com:antora-supplemental/triage-ux-kit.git#4b7888d2f18048e68e1176c9aca4abf7aa4bac40':
-    resolution: {commit: 4b7888d2f18048e68e1176c9aca4abf7aa4bac40, repo: git@github.com:antora-supplemental/triage-ux-kit.git, type: git}
-    version: 0.1.0
-    engines: {node: '>=18'}
 
   '@antora-supplemental/triage-ux-kit@https://codeload.github.com/antora-supplemental/triage-ux-kit/tar.gz/4b7888d2f18048e68e1176c9aca4abf7aa4bac40':
     resolution: {tarball: https://codeload.github.com/antora-supplemental/triage-ux-kit/tar.gz/4b7888d2f18048e68e1176c9aca4abf7aa4bac40}
@@ -1851,7 +1846,7 @@ snapshots:
     dependencies:
       '@antora/site-generator': 3.1.14
 
-  '@antora-supplemental/asciidoc-link-validator@git+https://git@github.com:antora-supplemental/asciidoc-link-validator.git#a956e9f4cb99c9011b5f4f617fc558f1d2d23c32':
+  '@antora-supplemental/asciidoc-link-validator@https://codeload.github.com/antora-supplemental/asciidoc-link-validator/tar.gz/a956e9f4cb99c9011b5f4f617fc558f1d2d23c32':
     dependencies:
       js-yaml: 4.3.2
 
@@ -1866,12 +1861,12 @@ snapshots:
 
   '@antora-supplemental/chassis-compose@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/b4f771fbfe7fc1b408ba978bed76853b664ba5e3#path:packages/chassis-compose(@antora/site-generator@3.1.14)':
     dependencies:
-      '@antora-supplemental/soft-nav': git+https://git@github.com:antora-supplemental/antora-ui-chassis.git#66df091d1de3d1735c75999a357529688a2d1e81&path:packages/soft-nav
-      '@antora-supplemental/soft-nav-context': git+https://git@github.com:antora-supplemental/antora-ui-chassis.git#2518b319a80b6abb23c0c4f7ca05fba896d69c4a&path:packages/soft-nav-context
+      '@antora-supplemental/soft-nav': https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/66df091d1de3d1735c75999a357529688a2d1e81#path:packages/soft-nav
+      '@antora-supplemental/soft-nav-context': https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/2518b319a80b6abb23c0c4f7ca05fba896d69c4a#path:packages/soft-nav-context
     optionalDependencies:
       '@antora/site-generator': 3.1.14
 
-  '@antora-supplemental/color-scheme@git+https://git@github.com:antora-supplemental/antora-ui-chassis.git#ecf83e69ec7bfac298bc01f8c388ac7acc1c9481&path:packages/color-scheme': {}
+  '@antora-supplemental/color-scheme@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/ecf83e69ec7bfac298bc01f8c388ac7acc1c9481#path:packages/color-scheme': {}
 
   '@antora-supplemental/contrast-check@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/59817cc2f02f591ba32585456b4e84a02d65c7b0#path:packages/contrast-check':
     dependencies:
@@ -1885,11 +1880,11 @@ snapshots:
     dependencies:
       js-yaml: 4.3.2
 
-  '@antora-supplemental/diagram-engines-shared@git+https://git@github.com:antora-supplemental/antora-diagram-engines.git#8e9eec9d367e7ce9763d71ba969b05d414a26c3a&path:packages/shared': {}
+  '@antora-supplemental/diagram-engines-shared@https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/8e9eec9d367e7ce9763d71ba969b05d414a26c3a#path:packages/shared': {}
 
   '@antora-supplemental/diagram-lightbox@https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/ada000d1e93ca9c25559fffd0116a12558e1f1b8#path:packages/diagram-lightbox(@antora/site-generator@3.1.14)':
     dependencies:
-      '@antora-supplemental/diagram-engines-shared': git+https://git@github.com:antora-supplemental/antora-diagram-engines.git#8e9eec9d367e7ce9763d71ba969b05d414a26c3a&path:packages/shared
+      '@antora-supplemental/diagram-engines-shared': https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/8e9eec9d367e7ce9763d71ba969b05d414a26c3a#path:packages/shared
     optionalDependencies:
       '@antora/site-generator': 3.1.14
 
@@ -1949,7 +1944,7 @@ snapshots:
 
   '@antora-supplemental/light-dark-mode@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/57cf0475f11cfcf474756086846110a18002fe02#path:packages/light-dark-mode':
     dependencies:
-      '@antora-supplemental/color-scheme': git+https://git@github.com:antora-supplemental/antora-ui-chassis.git#ecf83e69ec7bfac298bc01f8c388ac7acc1c9481&path:packages/color-scheme
+      '@antora-supplemental/color-scheme': https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/ecf83e69ec7bfac298bc01f8c388ac7acc1c9481#path:packages/color-scheme
 
   '@antora-supplemental/link-registry@https://codeload.github.com/antora-supplemental/link-registry/tar.gz/456896669725772ef9e3018f66fbbf83c8928f2f(@antora/site-generator@3.1.14)':
     optionalDependencies:
@@ -1957,7 +1952,7 @@ snapshots:
 
   '@antora-supplemental/link-validator@https://codeload.github.com/antora-supplemental/link-validator/tar.gz/1447da339198c2c74dc4456ab7aa3fd567c63304(@antora/site-generator@3.1.14)':
     dependencies:
-      '@antora-supplemental/asciidoc-link-validator': git+https://git@github.com:antora-supplemental/asciidoc-link-validator.git#a956e9f4cb99c9011b5f4f617fc558f1d2d23c32
+      '@antora-supplemental/asciidoc-link-validator': https://codeload.github.com/antora-supplemental/asciidoc-link-validator/tar.gz/a956e9f4cb99c9011b5f4f617fc558f1d2d23c32
     optionalDependencies:
       '@antora/site-generator': 3.1.14
 
@@ -1967,13 +1962,13 @@ snapshots:
 
   '@antora-supplemental/mermaid-client@https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/ada000d1e93ca9c25559fffd0116a12558e1f1b8#path:packages/mermaid-client(@antora/site-generator@3.1.14)':
     dependencies:
-      '@antora-supplemental/diagram-engines-shared': git+https://git@github.com:antora-supplemental/antora-diagram-engines.git#8e9eec9d367e7ce9763d71ba969b05d414a26c3a&path:packages/shared
+      '@antora-supplemental/diagram-engines-shared': https://codeload.github.com/antora-supplemental/antora-diagram-engines/tar.gz/8e9eec9d367e7ce9763d71ba969b05d414a26c3a#path:packages/shared
     optionalDependencies:
       '@antora/site-generator': 3.1.14
 
   '@antora-supplemental/nav-drift@https://codeload.github.com/antora-supplemental/nav-drift/tar.gz/2e32b6fc7a859d9e124dec100816fa6304c1f5b6':
     dependencies:
-      '@antora-supplemental/triage-ux-kit': git+https://git@github.com:antora-supplemental/triage-ux-kit.git#4b7888d2f18048e68e1176c9aca4abf7aa4bac40
+      '@antora-supplemental/triage-ux-kit': https://codeload.github.com/antora-supplemental/triage-ux-kit/tar.gz/4b7888d2f18048e68e1176c9aca4abf7aa4bac40
 
   '@antora-supplemental/nav-typology-diataxis@https://codeload.github.com/antora-supplemental/nav-typology-diataxis/tar.gz/5c4f5c7e7d08a0808db0c1e09b2038e9a200c951(@antora-supplemental/nav-typology@https://codeload.github.com/antora-supplemental/nav-typology/tar.gz/b8812b6b37d5202837616b34ce6e4f01dbc51156(@antora/site-generator@3.1.14))(@antora/site-generator@3.1.14)':
     dependencies:
@@ -1986,7 +1981,7 @@ snapshots:
 
   '@antora-supplemental/orphan-finder@https://codeload.github.com/antora-supplemental/orphan-finder/tar.gz/c75c5fd23f44724a59cc008b45e38e169be21f42(@antora/site-generator@3.1.14)':
     dependencies:
-      '@antora-supplemental/triage-ux-kit': git+https://git@github.com:antora-supplemental/triage-ux-kit.git#4b7888d2f18048e68e1176c9aca4abf7aa4bac40
+      '@antora-supplemental/triage-ux-kit': https://codeload.github.com/antora-supplemental/triage-ux-kit/tar.gz/4b7888d2f18048e68e1176c9aca4abf7aa4bac40
     optionalDependencies:
       '@antora/site-generator': 3.1.14
 
@@ -2012,19 +2007,17 @@ snapshots:
     dependencies:
       '@antora/site-generator': 3.1.14
 
-  '@antora-supplemental/soft-nav-context@git+https://git@github.com:antora-supplemental/antora-ui-chassis.git#2518b319a80b6abb23c0c4f7ca05fba896d69c4a&path:packages/soft-nav-context': {}
+  '@antora-supplemental/soft-nav-context@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/2518b319a80b6abb23c0c4f7ca05fba896d69c4a#path:packages/soft-nav-context': {}
 
   '@antora-supplemental/soft-nav-page-toc@https://codeload.github.com/antora-supplemental/soft-nav-page-toc/tar.gz/a3c96d4a7a6f0781fc0e84c94aeb1d4d62408d9e(@antora/site-generator@3.1.14)':
     optionalDependencies:
       '@antora/site-generator': 3.1.14
 
-  '@antora-supplemental/soft-nav@git+https://git@github.com:antora-supplemental/antora-ui-chassis.git#66df091d1de3d1735c75999a357529688a2d1e81&path:packages/soft-nav': {}
+  '@antora-supplemental/soft-nav@https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/66df091d1de3d1735c75999a357529688a2d1e81#path:packages/soft-nav': {}
 
   '@antora-supplemental/stale-page@https://codeload.github.com/antora-supplemental/stale-page/tar.gz/5c24c9bf8d5755487dd8c9156e8c8c96c23d841a':
     dependencies:
-      '@antora-supplemental/triage-ux-kit': git+https://git@github.com:antora-supplemental/triage-ux-kit.git#4b7888d2f18048e68e1176c9aca4abf7aa4bac40
-
-  '@antora-supplemental/triage-ux-kit@git+https://git@github.com:antora-supplemental/triage-ux-kit.git#4b7888d2f18048e68e1176c9aca4abf7aa4bac40': {}
+      '@antora-supplemental/triage-ux-kit': https://codeload.github.com/antora-supplemental/triage-ux-kit/tar.gz/4b7888d2f18048e68e1176c9aca4abf7aa4bac40
 
   '@antora-supplemental/triage-ux-kit@https://codeload.github.com/antora-supplemental/triage-ux-kit/tar.gz/4b7888d2f18048e68e1176c9aca4abf7aa4bac40': {}
 
