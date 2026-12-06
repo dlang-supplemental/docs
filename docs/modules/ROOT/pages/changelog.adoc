@@ -16,6 +16,10 @@ This changelog records notable changes to the D Lang Supplemental documentation 
 
 == 2026-12-05
 
+=== Facto v0.5.8 and Valentus 4.3.6: heading jumps
+
+* Moved to Facto stack `v0.5` (v0.5.8) and the Valentus `v4` bundle (4.3.6). Clicking a heading or TOC hash no longer reloads the article or jumps back to the top, and the target heading stays below the sticky header. The themed-svg and keyword-pill fixes from earlier today stay in place.
+
 === Facto v0.5.7: saved theme after Back, unlisted pages in the sidebar
 
 * Moved to Facto stack `v0.5` (v0.5.7). A page restored with the browser Back or Forward button, refocused, or changed in another tab now shows the saved light or dark choice instead of the old one.
