@@ -1,4 +1,4 @@
-import { upgradeThemedSvgImages } from "https://cdn.jsdelivr.net/npm/@devcentr/themed-svg@0.2.3/browser/themed-svg-element.js"
+import { upgradeThemedSvgImages } from "./themed-svg-element.js"
 
 upgradeThemedSvgImages(document, {
   selector: ".imageblock.themed-svg img",
