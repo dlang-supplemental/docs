@@ -6,6 +6,10 @@ This changelog records notable changes to the D Lang Supplemental documentation 
 
 == 2026-12-06
 
+=== Facto v0.5.10: late load and smooth fragment jumps
+
+* Moved to Facto stack `v0.5` (v0.5.10) and the Valentus `v4` bundle (4.3.8). A soft navigation to a deep heading no longer jumps back to the top when the window load event fires after diagrams finish, and the heading stays lined up after late image layout even when the page uses smooth scrolling.
+
 === Facto v0.5.9: keyword article links and deep heading jumps
 
 * Moved to Facto stack `v0.5` (v0.5.9) and the Valentus `v4` bundle (4.3.7). Keyword landing pages keep article links on this site (they no longer drop the `/docs` prefix), and article titles no longer show literal HTML tags. A soft navigation to a deep heading on a page with diagrams stays on that heading after the images load. A direct hash load uses the same header clearance as a TOC click.
