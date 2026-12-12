@@ -4,6 +4,11 @@
 
 This changelog records notable changes to the D Lang Supplemental documentation portal itself, including playbook additions, configuration changes, and global reorganizations.
 
+== 2026-12-12
+
+=== Facto v0.5.14: wrapping page titles and Source line placement
+
+* Refreshed the lockfile on the rolling Facto stack `v0.5` line (v0.5.14). The rolling Valentus `v4` bundle is 4.3.10, so content page titles wrap onto new lines instead of ending in an ellipsis, and on desktop the Source line shares the row with the reading-width control.
 == 2026-12-06
 
 === Facto v0.5.10: late load and smooth fragment jumps
