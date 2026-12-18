@@ -1,0 +1,3 @@
+= Changelog
+
+Docs site history lives in link:docs/modules/ROOT/pages/changelog/site.adoc[docs/modules/ROOT/pages/changelog/site.adoc] and the combined four-scope timeline is published at https://dlang-supplemental.github.io/docs/home/changelog/[dlang-supplemental.github.io/docs/home/changelog/^].

@@ -16,4 +16,6 @@
 * xref:notify-docs-hub-link-changes.adoc[Hub link-cache invalidation]
 * xref:flutter-skia-impeller-rendering.adoc[Flutter: Skia & Impeller]
 * xref:changelog.adoc[Changelog]
+** xref:changelog/org.adoc[Org-Wide]
+** xref:changelog/site.adoc[Docs Site]
 ;; navtree-parent-association: changelog-details/ -> changelog.adoc

@@ -1,0 +1,126 @@
+satellites:
+  - repo: dlang-supplemental/d-emoji
+    title: d-emoji
+    url: https://github.com/dlang-supplemental/d-emoji
+    changelogUrl: https://github.com/dlang-supplemental/d-emoji/blob/main/CHANGELOG.adoc
+    section: Libraries
+    latestDate: "2026-12-18"
+    summary: Transferred d-emoji from dev-centr to dlang-supplemental as a standalone BSL-1.0 D utility library.
+  - repo: dlang-supplemental/dew
+    title: dew
+    url: https://github.com/dlang-supplemental/dew
+    changelogUrl: https://github.com/dlang-supplemental/dew/blob/main/CHANGELOG.adoc
+    section: UI & Rendering
+    latestDate: "2026-12-18"
+    summary: Context menu dispatch, minWidth/minHeight layout bounds, and Vello font measurement alignment (0.1.16).
+  - repo: dlang-supplemental/dui
+    title: dui
+    url: https://github.com/dlang-supplemental/dui
+    changelogUrl: https://github.com/dlang-supplemental/dui/blob/main/CHANGELOG.adoc
+    section: UI & Rendering
+    latestDate: "2026-12-18"
+    summary: Context menus, dropdown buttons, min-width buttons, caret precision, and segmented text undo/redo (0.1.15).
+  - repo: dlang-supplemental/kdl-d
+    title: kdl-d
+    url: https://github.com/dlang-supplemental/kdl-d
+    changelogUrl: https://github.com/dlang-supplemental/kdl-d/blob/main/CHANGELOG.adoc
+    section: Formats & Parsing
+    latestDate: "2026-12-18"
+    summary: Moved conformance-tgc out of root dub.sdl into standalone tests/conformance-tgc (0.2.1).
+  - repo: dlang-supplemental/dub-publish
+    title: dub-publish
+    url: https://github.com/dlang-supplemental/dub-publish
+    changelogUrl: https://github.com/dlang-supplemental/dub-publish/blob/main/CHANGELOG.adoc
+    docsRef: home::publishing-packages-from-the-cli.adoc
+    section: Guides
+    latestDate: "2026-12-18"
+    summary: Fixed --version and -V before subcommand validation and upgraded to prohelp 0.8.0 (0.5.10).
+  - repo: dlang-supplemental/dubx
+    title: dubx
+    url: https://github.com/dlang-supplemental/dubx
+    changelogUrl: https://github.com/dlang-supplemental/dubx/blob/main/CHANGELOG.adoc
+    section: CLI & Packaging
+    latestDate: "2026-12-18"
+    summary: Bare-run FreeCLI welcome screen and prohelp 0.8.0 upgrade (0.6.0).
+  - repo: dlang-supplemental/vello-d
+    title: vello-d
+    url: https://github.com/dlang-supplemental/vello-d
+    changelogUrl: https://github.com/dlang-supplemental/vello-d/blob/main/CHANGELOG.adoc
+    section: UI & Rendering
+    latestDate: "2026-12-18"
+    summary: Image cache, ASCII glyph fast path, Vulkan/DX12 blitter, and rounded/gradient C ABI (0.1.5).
+  - repo: dlang-supplemental/langcodes
+    title: langcodes
+    url: https://github.com/dlang-supplemental/langcodes
+    changelogUrl: https://github.com/dlang-supplemental/langcodes/blob/main/CHANGELOG.adoc
+    section: Libraries
+    latestDate: "2026-12-12"
+    summary: Upgraded CLI help output to prohelp 0.4.1.
+  - repo: dlang-supplemental/tgc
+    title: tgc
+    url: https://github.com/dlang-supplemental/tgc
+    changelogUrl: https://github.com/dlang-supplemental/tgc/blob/main/CHANGELOG.adoc
+    docsRef: home::demos/tgc/index.adoc
+    section: Demos & Proposals
+    latestDate: "2026-12-06"
+    summary: Concurrency, safety, and architecture hardening across issues #3-#14 (0.2.1).
+  - repo: dlang-supplemental/jxl-d
+    title: jxl-d
+    url: https://github.com/dlang-supplemental/jxl-d
+    changelogUrl: https://github.com/dlang-supplemental/jxl-d/blob/main/CHANGELOG.adoc
+    docsRef: https://dlang-supplemental.github.io/jxl-d/
+    section: Media & Codecs
+    latestDate: "2026-12-06"
+    summary: Updated macOS Intel CI runner to macos-15-intel.
+  - repo: dlang-supplemental/shell-colorizer
+    title: shell-colorizer
+    url: https://github.com/dlang-supplemental/shell-colorizer
+    changelogUrl: https://github.com/dlang-supplemental/shell-colorizer/blob/main/CHANGELOG.adoc
+    section: CLI & Packaging
+    latestDate: "2026-11-30"
+    summary: Initial v0.1.0 release with OKLCH palettes, tokenizers, and ANSI/JSON/HTML/CSS renderers.
+  - repo: dlang-supplemental/pty-d
+    title: pty-d
+    url: https://github.com/dlang-supplemental/pty-d
+    changelogUrl: https://github.com/dlang-supplemental/pty-d/blob/main/CHANGELOG.adoc
+    section: Libraries
+    latestDate: "2026-11-15"
+    summary: Moved README table of contents into header expander; portable ConPTY/POSIX PTY bindings.
+  - repo: dlang-supplemental/repo-get
+    title: repo-get
+    url: https://github.com/dlang-supplemental/repo-get
+    changelogUrl: https://github.com/dlang-supplemental/repo-get/blob/main/CHANGELOG.adoc
+    docsRef: https://dlang-supplemental.github.io/repo-get/
+    section: CLI & Packaging
+    latestDate: "2026-11-15"
+    summary: Moved README table of contents into header expander; crawlability and no-JS site fallback.
+  - repo: dlang-supplemental/vt-d
+    title: vt-d
+    url: https://github.com/dlang-supplemental/vt-d
+    changelogUrl: https://github.com/dlang-supplemental/vt-d/blob/main/CHANGELOG.adoc
+    section: Libraries
+    latestDate: "2026-11-15"
+    summary: Moved README table of contents into header expander; VT/ANSI parser and character-cell Screen.
+  - repo: dlang-supplemental/yaml-edit-d
+    title: yaml-edit-d
+    url: https://github.com/dlang-supplemental/yaml-edit-d
+    changelogUrl: https://github.com/dlang-supplemental/yaml-edit-d/blob/main/CHANGELOG.adoc
+    section: Formats & Parsing
+    latestDate: "2026-11-15"
+    summary: Moved README table of contents into header expander; format-preserving YAML CST library (0.1.0).
+  - repo: dlang-supplemental/dlang-supplemental.github.io
+    title: dlang-supplemental.github.io
+    url: https://github.com/dlang-supplemental/dlang-supplemental.github.io
+    changelogUrl: https://github.com/dlang-supplemental/dlang-supplemental.github.io/blob/main/CHANGELOG.adoc
+    docsRef: https://dlang-supplemental.github.io/
+    section: Org Site
+    latestDate: "2026-11-15"
+    summary: Moved README table of contents into header expander; org welcome site, blog, and news.
+  - repo: dlang-supplemental/jxl-rs-d
+    title: jxl-rs-d
+    url: https://github.com/dlang-supplemental/jxl-rs-d
+    changelogUrl: https://github.com/dlang-supplemental/jxl-rs-d/blob/main/CHANGELOG.adoc
+    docsRef: https://dlang-supplemental.github.io/jxl-rs-d/
+    section: Media & Codecs
+    latestDate: "2026-07-20"
+    summary: Static Rust bridge linking on Linux and Windows ARM64 CI fixes.

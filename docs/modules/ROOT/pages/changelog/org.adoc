@@ -1,0 +1,43 @@
+= Org-Wide Changelog
+:navtitle: Org-Wide
+:toclevels: 3
+:changelog-scope: org
+
+This page tracks organization-level decisions, policies, repository transfers, and cross-project milestones across https://github.com/dlang-supplemental[dlang-supplemental].
+
+== 2026-12-18
+
+=== Four-scope changelog layout and satellite cross-links
+
+* Standardized D Lang Supplemental documentation onto four changelog scopes: org-wide, docs site, project components, and satellite repositories (`docs/satellites.yml`).
+* Transferred `d-emoji` from `dev-centr` to `dlang-supplemental` as a standalone BSL-1.0 D utility library.
+
+== 2026-11-20
+
+=== Default docs template pointer
+
+* Recorded the suggested default docs template from `dev-centr/agent-rules` in `dlang-supplemental/.github`.
+
+== 2026-10-17
+
+=== Hub link-cache invalidation dispatch
+
+* Added reusable `docs-hub-link-cache-invalidate` workflow in `dlang-supplemental/.github` for cross-repo documentation link updates.
+
+== 2026-10-05
+
+=== Organization UTF-8 encoding guard
+
+* Rolled out the UTF-8 mojibake encoding guard workflow and cleaned double-encoded characters across organization repositories.
+
+== 2026-08-18
+
+=== Organization agent-rules pointer
+
+* Pointed organization contributors to `dlang-supplemental/agent-rules` and the canonical `dev-centr/agent-rules` repository.
+
+== 2026-07-24
+
+=== Organization branding and docs portal
+
+* Published the D+ organization mark (`#B03931`) across the GitHub organization profile, welcome site (`dlang-supplemental.github.io`), and Antora docs hub.
