@@ -25,9 +25,6 @@ content:
     - url: https://github.com/dlang-supplemental/densor.git
       branches: [main]
       start_path: docs
-    - url: https://github.com/dlang-supplemental/fluidsync-daemon.git
-      branches: [main]
-      start_path: docs
     - url: https://github.com/dlang-supplemental/vector-store-dlang.git
       branches: [main]
       start_path: docs
