@@ -7,6 +7,10 @@ This page tracks organization-level decisions, policies, repository transfers, a
 
 == 2027-01-01
 
+=== File-manager notice stays after the command
+
+* The xref:demos/cli-launch/index.adoc[CLI launch notice] page shows the window that stays after the command exits, with a scrollable output area and Close on the bottom bar.
+
 === File-manager CLI notice demo
 
 * Added xref:demos/cli-launch/index.adoc[CLI launch notice] to the demos index. The page shows the window a command opens when it was started from a file manager.

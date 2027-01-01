@@ -9,9 +9,9 @@
 
 A command-line tool is usually started from a terminal that stays open. If the same program is started from a file manager, the console can appear and then close before anyone can read it.
 
-This notice is the window that stays. It says what was started, and it shows the text the command printed.
+This notice is the window that stays. It says what was started, and it keeps the text the command printed after the command itself has exited.
 
-image::dui-cli-launch-window.png[Notice window after a file-manager launch: the explanation, the command output, and Close,width=640,alt="File-manager CLI notice window"]
+image::dui-cli-launch-window.png[Notice window after a file-manager launch: the explanation, a scrollable output area, and Close on the right of the bottom bar,width=640,alt="File-manager CLI notice window"]
 
 == What the person sees
 
@@ -19,7 +19,7 @@ You started the tool from a file manager, not from a terminal that stays open. T
 
 If the tool also has a normal window, the notice names that window by its title. Look for the title in the launcher. The notice does not open that window for you.
 
-Close dismisses the notice. A service that was started this way keeps running after the notice closes.
+The output area scrolls when the command printed more than fits. Close sits on the right of the bottom bar and dismisses the notice. The window follows the system light or dark setting. A service that was started this way keeps running after the notice closes. When that service later exits, the notice stays open with the output still there.
 
 == What does not open the notice
 
