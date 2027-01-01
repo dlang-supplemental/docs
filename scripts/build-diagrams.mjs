@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node
 import path from "node:path"
 import { fileURLToPath } from "node:url"
 import { DOMParser } from "@xmldom/xmldom"
-import { prepareThemedMermaidSvgDualOutput } from "@dev-centr/mermaid-svg-css-vars"
+import { prepareThemedMermaidSvgDualOutput } from "@devcentr/mermaid-svg-css-vars"
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..")
 const sourceDir = path.join(root, "docs", "modules", "ROOT", "partials", "diagrams")
