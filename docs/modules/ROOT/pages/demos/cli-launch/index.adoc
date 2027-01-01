@@ -1,0 +1,30 @@
+= File-manager CLI notice
+:description: What a command-line tool shows when someone starts it from a file manager instead of a terminal.
+:navtitle: CLI launch notice
+:page-audience: People who start desktop tools, and authors of those tools
+:page-usage-context: Demo of the notice window a CLI opens when it is started from a file manager
+:page-orig-author: name=Ryan Johnson; harness=Cursor; model=Composer
+:page-last-author: name=Ryan Johnson; harness=Cursor; model=Composer
+:page-last-edited: 2027-01-01
+
+A command-line tool is usually started from a terminal that stays open. If the same program is started from a file manager, the console can appear and then close before anyone can read it.
+
+This notice is the window that stays. It says what was started, and it shows the text the command printed.
+
+image::dui-cli-launch-window.png[Notice window after a file-manager launch: the explanation, the command output, and Close,width=640,alt="File-manager CLI notice window"]
+
+== What the person sees
+
+You started the tool from a file manager, not from a terminal that stays open. The sentence says whether the command finished, failed, or is still running. The lines under that sentence are the same lines the terminal would have shown.
+
+If the tool also has a normal window, the notice names that window by its title. Look for the title in the launcher. The notice does not open that window for you.
+
+Close dismisses the notice. A service that was started this way keeps running after the notice closes.
+
+== What does not open the notice
+
+Starting the same command from a terminal leaves the output in that terminal. A script, a pipe, or CI does the same. The notice is only for a launch that would otherwise vanish.
+
+== Try it
+
+The runnable example is `examples/cli_launch` in https://github.com/dlang-supplemental/dui[dlang-supplemental/dui]. From a terminal it prints and exits. `DUI_CLI_WINDOW=force` opens the notice so the window can be checked without a file-manager launch.

@@ -7,5 +7,6 @@ Runnable scenarios and visual explainers for prototypes published on this site.
 ++++
 <ul>
   <li><a href="tgc/index.html">Thread-local GC (<code>tgc</code>)</a> — pause isolation, shared regions, benchmark harness.</li>
+  <li><a href="cli-launch/index.html">File-manager CLI notice</a> — the window a command shows when it was started from a file manager.</li>
 </ul>
 ++++

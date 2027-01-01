@@ -9,6 +9,7 @@
 ** xref:blog/thread-local-gc-tgc.adoc[Thread-local GC (tgc)]
 * xref:demos/index.adoc[Demos]
 ** xref:demos/tgc/index.adoc[tgc demo]
+** xref:demos/cli-launch/index.adoc[CLI launch notice]
 * xref:learning-about-d.adoc[Learning about D]
 * xref:aspect-oriented-programming-roadmap.adoc[AOP Roadmap]
 * xref:dub-local-remote-paths.adoc[DUB Local vs Remote Paths]

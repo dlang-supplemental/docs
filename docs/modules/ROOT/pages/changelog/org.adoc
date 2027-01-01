@@ -5,6 +5,12 @@
 
 This page tracks organization-level decisions, policies, repository transfers, and cross-project milestones across https://github.com/dlang-supplemental[dlang-supplemental].
 
+== 2027-01-01
+
+=== File-manager CLI notice demo
+
+* Added xref:demos/cli-launch/index.adoc[CLI launch notice] to the demos index. The page shows the window a command opens when it was started from a file manager.
+
 == 2026-12-18
 
 === Four-scope changelog layout and satellite cross-links
